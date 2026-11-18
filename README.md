@@ -14,7 +14,7 @@
 </p>
 
 </p>
- <img src="https://media.discordapp.net/attachments/1441333846154018927/1561711051005755432/Illustration15_41.png?ex=6ad75841&is=6ad606c1&hm=504c5b611065f945e232a8de818489254d882d171631a9649c2e6fc9edc23234&=&format=webp&quality=lossless&width=512&height=452"> 
+ <img src="https://media.discordapp.net/attachments/1441333846154018927/1561711051005755432/Illustration15_41.png?ex=6afe3c81&is=6afceb01&hm=cc890765d20f10daa9995d7324371e72ecf6ae109aa4ed57229566af0480f01d&format=webp&quality=lossless&width=512&height=452"> 
  <p></p>
 
  
