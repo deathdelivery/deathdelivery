@@ -5,8 +5,7 @@
  
  ![](https://komarev.com/ghpvc/?username=deathdelivery&color=7d93c9&label=packages&abbreviated=true&style=plastic)
  <p></p>
- 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=czytjgy9qs1pdf3qatbz24mtj&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=76ada6&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+
 <p>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Barriecito&size=26&duration=3600&pause=100&color=68789D&background=00000057&center=true&vCenter=true&width=435&lines=hold+meeee;kiss+meeee;whisperrrr;sweetlyyy;that+youuuu;love+me;foreverrrr+)](https://git.io/typing-svg)
@@ -14,7 +13,7 @@
 </p>
 
 </p>
- <img src="https://media.discordapp.net/attachments/1441333846154018927/1561711051005755432/Illustration15_41.png?ex=6afe3c81&is=6afceb01&hm=cc890765d20f10daa9995d7324371e72ecf6ae109aa4ed57229566af0480f01d&format=webp&quality=lossless&width=512&height=452"> 
+ <img src="https://files.catbox.moe/kzaaxu.png"> 
  <p></p>
 
  
